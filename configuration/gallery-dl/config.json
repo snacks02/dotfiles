@@ -1,0 +1,21 @@
+{
+  "extractor": {
+    "base-directory": ".",
+    "danbooru": {
+      "directory": ["{search_tags}"],
+      "filename": "{parent_id|id}_{id}.{extension}"
+    },
+    "gelbooru": {
+      "directory": ["{search_tags}"],
+      "filename": "{id}.{extension}"
+    },
+    "wallhaven": {
+      "directory": ["{search[tags]}"],
+      "filename": "wallhaven-{id}.{extension}"
+    },
+    "yandere": {
+      "directory": ["{search_tags}"],
+      "filename": "{parent_id|id}_{id}.{extension}"
+    }
+  }
+}

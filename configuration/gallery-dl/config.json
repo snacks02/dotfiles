@@ -9,6 +9,13 @@
       "directory": ["{search_tags}"],
       "filename": "{id}.{extension}"
     },
+    "oauth": {
+      "browser": false
+    },
+    "pixiv": {
+      "directory": ["{search[word]|user[name]}"],
+      "filename": "{id}_p{num}.{extension}"
+    },
     "wallhaven": {
       "directory": ["{search[tags]}"],
       "filename": "wallhaven-{id}.{extension}"

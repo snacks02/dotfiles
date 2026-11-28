@@ -2,30 +2,30 @@
   "extractor": {
     "base-directory": ".",
     "danbooru": {
-      "directory": ["{search_tags}"],
+      "directory": ["{category}", "{search_tags}"],
       "filename": "{parent_id|id}_{id}.{extension}"
     },
     "gelbooru": {
-      "directory": ["{search_tags}"],
+      "directory": ["{category}", "{search_tags}"],
       "filename": "{id}.{extension}"
     },
     "konachan": {
-      "directory": ["{search_tags}"],
+      "directory": ["{category}", "{search_tags}"],
       "filename": "{parent_id|id}_{id}.{extension}"
     },
     "oauth": {
       "browser": false
     },
     "pixiv": {
-      "directory": ["{search[word]|user[name]}"],
+      "directory": ["{category}", "{search[word]|user[name]}"],
       "filename": "{id}_p{num}.{extension}"
     },
     "wallhaven": {
-      "directory": ["{search[tags]}"],
+      "directory": ["{category}", "{search[tags]}"],
       "filename": "wallhaven-{id}.{extension}"
     },
     "yandere": {
-      "directory": ["{search_tags}"],
+      "directory": ["{category}", "{search_tags}"],
       "filename": "{parent_id|id}_{id}.{extension}"
     }
   }

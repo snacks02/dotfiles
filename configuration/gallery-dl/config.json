@@ -20,6 +20,7 @@
       "directory": ["{category}", "{search[word]|user[name]}"],
       "filename": "{id}_p{num}.{extension}"
     },
+    "ugoira": false,
     "wallhaven": {
       "directory": ["{category}", "{search[tags]}"],
       "filename": "wallhaven-{id}.{extension}"

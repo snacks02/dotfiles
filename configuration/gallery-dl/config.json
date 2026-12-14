@@ -9,10 +9,6 @@
       "directory": ["{category}", "{search_tags}"],
       "filename": "{id}.{extension}"
     },
-    "konachan": {
-      "directory": ["{category}", "{search_tags}"],
-      "filename": "{parent_id|id}_{id}.{extension}"
-    },
     "oauth": {
       "browser": false
     },

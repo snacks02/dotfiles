@@ -2,11 +2,14 @@
   "extractor": {
     "base-directory": ".",
     "danbooru": {
-      "directory": ["{category}", "{search_tags}"],
+      "directory": ["{category}", "{search_tags|''}"],
       "filename": "{parent_id|id}_{id}.{extension}"
     },
+    "directlink": {
+      "directory": [""]
+    },
     "gelbooru": {
-      "directory": ["{category}", "{search_tags}"],
+      "directory": ["{category}", "{search_tags|''}"],
       "filename": "{id}.{extension}"
     },
     "oauth": {
@@ -14,15 +17,15 @@
     },
     "pixiv": {
       "directory": ["{category}", "{search[word]|user[name]}"],
-      "filename": "{id}_p{num}.{extension}"
+      "filename": "{id}_{num}.{extension}"
     },
     "ugoira": false,
     "wallhaven": {
-      "directory": ["{category}", "{search[tags]}"],
-      "filename": "wallhaven-{id}.{extension}"
+      "directory": ["{category}", "{search[tags]|''}"],
+      "filename": "{id}.{extension}"
     },
     "yandere": {
-      "directory": ["{category}", "{search_tags}"],
+      "directory": ["{category}", "{search_tags|''}"],
       "filename": "{parent_id|id}_{id}.{extension}"
     }
   }

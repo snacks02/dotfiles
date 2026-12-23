@@ -8,7 +8,6 @@
   "auto_install_extensions": {
     "dockerfile": true,
     "fish": true,
-    "html": true,
     "ruby": true,
     "toml": true,
   },
@@ -51,14 +50,11 @@
   },
   "project_panel": {
     "auto_fold_dirs": false,
-    "default_width": 260,
+    "default_width": 256,
     "dock": "left",
     "indent_guides": {
       "show": "never",
     },
-  },
-  "session": {
-    "trust_all_worktrees": true,
   },
   "show_whitespaces": "none",
   "suggest_extensions": false,

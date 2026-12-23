@@ -15,8 +15,6 @@ symlink configuration/fontconfig/fonts.conf .config/fontconfig/fonts.conf
 symlink configuration/gallery-dl/config.json .config/gallery-dl/config.json
 symlink configuration/git/config .config/git/config
 symlink configuration/lazygit/config.yml .config/lazygit/config.yml
-symlink configuration/mpv/input.conf .config/mpv/input.conf
-symlink configuration/mpv/mpv.conf .config/mpv/mpv.conf
 symlink configuration/npm/npmrc .config/npm/npmrc
 symlink configuration/opencode/cli.json .config/opencode/cli.json
 symlink configuration/opencode/opencode.json .config/opencode/opencode.json

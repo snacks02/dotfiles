@@ -22,6 +22,10 @@ white   = "#abb2bf"
 background = "#282c34"
 foreground = "#abb2bf"
 
+[cursor.style]
+blinking = "On"
+shape = "Beam"
+
 [font.bold]
 style = "Regular"
 
